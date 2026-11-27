@@ -1,0 +1,16 @@
+# Render / video artifacts
+brag-output/
+brag-output-*/
+.hyperframes/
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets & local environment
+.env
+.env.*
+*.pem
+*.key
