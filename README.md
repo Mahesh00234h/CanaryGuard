@@ -158,3 +158,5 @@ Invoke-RestMethod -Method Post -Uri "http://127.0.0.1:8000/simulate-fault/false"
 - **Strict Human Gate for Promotions:** No weight increase (`10% → 25% → 50% → 100%`) executes until an operator explicitly enters `y`.
 - **Zero-Approval Emergency Kill-Switch:** When `canary["requests"] >= 5` and `canary["error_rate"] > 5.0`, `agent.py` bypasses prompts and runs `flagsmith --yes flag update inference_router --weight 38318=0` immediately.
 - **Hardened CLI Subprocess Execution:** Uses `stdin=subprocess.DEVNULL`, `encoding="utf-8"` with `errors="replace"`, and a `15s` timeout so interactive prompts or console encoding issues on Windows cannot hang a rollback.
+#   C a n a r y G u a r d  
+ 
